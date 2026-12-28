@@ -1,0 +1,8 @@
+{
+  "name": "hub-api",
+  "dockerComposeFile": "compose.yaml",
+  "service": "api",
+  "workspaceFolder": "/workspace",
+  "remoteUser": "node",
+  "customizations": { "vscode": { "extensions": ["dbaeumer.vscode-eslint", "esbenp.prettier-vscode"] } }
+}

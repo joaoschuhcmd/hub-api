@@ -1,0 +1,24 @@
+# dependências e build
+node_modules/*
+dist/*
+coverage/*
+*.tsbuildinfo
+
+# variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# logs e temporários
+logs/
+*.log
+tmp/
+
+# editor e sistema
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+.DS_Store
+Thumbs.db
