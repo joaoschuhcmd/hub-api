@@ -1,15 +1,15 @@
 # dependências e build
-node_modules/*
-dist/*
-coverage/*
-*.tsbuildinfo
+/node_modules
+/dist
+/coverage
+/*.tsbuildinfo
 
 # variáveis de ambiente e segredos
-.env
-.env.*
-!.env.example
-*.pem
-*.key
+/.env
+/.env.*
+/!.env.example
+/*.pem
+/*.key
 
 # logs e temporários
 logs/
